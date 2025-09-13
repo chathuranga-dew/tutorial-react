@@ -1,0 +1,19 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1;
+  font-weight: 400;
+  background-color: #a5a6bd;
+}
+
+.app {
+  width: 520px;
+  display: flex;
+  flex-direction: column;
+  img {
+    border-radius: 1rem;
+    height: auto;
+  }
+  background-color: #f9f9f9;
+  padding: 2rem;
+  color: #686a9e;
+}
